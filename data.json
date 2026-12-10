@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-10 06:20:23",
+  "updated": "2026-12-10 13:13:28",
   "data": {
     "^VIX": {
-      "price": 20.73,
-      "change": -1.1,
-      "changePct": -5.0389,
+      "price": 21.26,
+      "change": 0.53,
+      "changePct": 2.5567,
       "high52": 40.03,
-      "low52": 0.0,
+      "low52": 13.38,
       "volume": 0,
       "currency": "USD",
       "name": "CBOE Volatility Index",
@@ -62,33 +62,33 @@
       "athDate": "2026-08-14"
     },
     "VWRA.L": {
-      "price": 181.86,
-      "change": 1.36,
-      "changePct": 0.7535,
+      "price": 180.82,
+      "change": -1.04,
+      "changePct": -0.5719,
       "high52": 202.3,
       "low52": 140.22,
-      "volume": 134023,
+      "volume": 54355,
       "currency": "USD",
       "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
       "ath": 195.82,
       "athDate": "2026-08-17"
     },
     "XNAS.L": {
-      "price": 62.31,
-      "change": 0.81,
-      "changePct": 1.3171,
+      "price": 61.85,
+      "change": -0.46,
+      "changePct": -0.7382,
       "high52": 72.8,
       "low52": 53.46,
-      "volume": 58262,
+      "volume": 18398,
       "currency": "USD",
       "name": "Xtrackers NASDAQ 100 UCITS ETF 1C",
       "ath": 72.73,
       "athDate": "2026-10-06"
     },
     "USDSGD=X": {
-      "price": 1.2917,
-      "change": -0.0015,
-      "changePct": -0.1129,
+      "price": 1.2929,
+      "change": -0.0003,
+      "changePct": -0.0201,
       "high52": 1.299,
       "low52": 1.2588,
       "volume": 0,
@@ -343,7 +343,7 @@
       "week4Pct": -18.72,
       "sma200": 168.92,
       "vsSma200Pct": -36.43,
-      "high52": 279.44,
+      "high52": 278.2,
       "low52": 90.32
     },
     "SHOP": {
