@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22 06:16:02",
+  "updated": "2026-12-22 13:10:19",
   "data": {
     "^VIX": {
-      "price": 17.0,
-      "change": -0.39,
-      "changePct": -2.2427,
+      "price": 17.81,
+      "change": 0.81,
+      "changePct": 4.7647,
       "high52": 40.03,
-      "low52": 0.0,
+      "low52": 13.38,
       "volume": 0,
       "currency": "USD",
       "name": "CBOE Volatility Index",
@@ -14,9 +14,9 @@
       "athDate": "2020-03-16"
     },
     "^DJI": {
-      "price": 49799.83,
-      "change": 225.2011,
-      "changePct": 0.4543,
+      "price": 49799.8,
+      "change": 225.1711,
+      "changePct": 0.4542,
       "high52": 54744.33,
       "low52": 45057.28,
       "volume": 579098283,
@@ -50,8 +50,8 @@
       "athDate": "2026-10-06"
     },
     "^RUT": {
-      "price": 2695.6587,
-      "change": 8.4888,
+      "price": 2695.659,
+      "change": 8.4891,
       "changePct": 0.3159,
       "high52": 3069.71,
       "low52": 2404.99,
@@ -62,33 +62,33 @@
       "athDate": "2026-08-14"
     },
     "VWRA.L": {
-      "price": 181.68,
+      "price": 181.12,
       "change": null,
       "changePct": null,
       "high52": 202.3,
       "low52": 140.22,
-      "volume": 198775,
+      "volume": 84648,
       "currency": "USD",
       "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
       "ath": 195.82,
       "athDate": "2026-08-17"
     },
     "XNAS.L": {
-      "price": 64.43,
+      "price": 63.85,
       "change": null,
       "changePct": null,
       "high52": 72.8,
       "low52": 53.46,
-      "volume": 87266,
+      "volume": 11560,
       "currency": "USD",
       "name": "Xtrackers NASDAQ 100 UCITS ETF 1C",
       "ath": 72.73,
       "athDate": "2026-10-06"
     },
     "USDSGD=X": {
-      "price": 1.3012,
-      "change": -0.0009,
-      "changePct": -0.066,
+      "price": 1.301,
+      "change": -0.0011,
+      "changePct": -0.0814,
       "high52": 1.3048,
       "low52": 1.2588,
       "volume": 0,
@@ -135,7 +135,7 @@
       "week4Pct": 13.22,
       "sma200": 379.05,
       "vsSma200Pct": 3.3,
-      "high52": 498.83,
+      "high52": 491.97,
       "low52": 297.38
     },
     "PLTR": {
@@ -253,7 +253,7 @@
       "sma200": 804.57,
       "vsSma200Pct": -0.57,
       "high52": 1255.0,
-      "low52": 268.29
+      "low52": 272.32
     },
     "ARM": {
       "name": "Arm Holdings plc",
