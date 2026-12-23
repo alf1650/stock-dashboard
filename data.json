@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23 13:35:48",
+  "updated": "2026-12-23 13:48:57",
   "data": {
     "^VIX": {
-      "price": 17.18,
+      "price": 17.15,
       "change": null,
       "changePct": null,
       "high52": 40.03,
@@ -62,33 +62,33 @@
       "athDate": "2026-08-14"
     },
     "VWRA.L": {
-      "price": 181.76,
-      "change": 0.86,
-      "changePct": 0.4754,
+      "price": 181.74,
+      "change": 0.84,
+      "changePct": 0.4643,
       "high52": 202.3,
       "low52": 140.22,
-      "volume": 90987,
+      "volume": 98612,
       "currency": "USD",
       "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
       "ath": 195.82,
       "athDate": "2026-08-17"
     },
     "XNAS.L": {
-      "price": 63.97,
-      "change": 0.36,
-      "changePct": 0.5659,
+      "price": 63.91,
+      "change": 0.3,
+      "changePct": 0.4716,
       "high52": 72.8,
       "low52": 53.46,
-      "volume": 6416,
+      "volume": 7504,
       "currency": "USD",
       "name": "Xtrackers NASDAQ 100 UCITS ETF 1C",
       "ath": 72.73,
       "athDate": "2026-10-06"
     },
     "USDSGD=X": {
-      "price": 1.3014,
-      "change": 0.0008,
-      "changePct": 0.06,
+      "price": 1.3017,
+      "change": 0.0011,
+      "changePct": 0.083,
       "high52": 1.3048,
       "low52": 1.2588,
       "volume": 0,
