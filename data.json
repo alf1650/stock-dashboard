@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24 13:09:15",
+  "updated": "2026-12-24 13:19:36",
   "data": {
     "^VIX": {
-      "price": 15.61,
-      "change": -0.07,
-      "changePct": -0.4464,
+      "price": 15.56,
+      "change": -0.12,
+      "changePct": -0.7653,
       "high52": 40.03,
       "low52": 13.52,
       "volume": 0,
