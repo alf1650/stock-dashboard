@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24 14:09:46",
+  "updated": "2026-12-24 14:19:57",
   "data": {
     "^VIX": {
-      "price": 15.45,
-      "change": -0.23,
-      "changePct": -1.4668,
+      "price": 15.44,
+      "change": -0.24,
+      "changePct": -1.5306,
       "high52": 40.03,
       "low52": 13.52,
       "volume": 0,
@@ -86,9 +86,9 @@
       "athDate": "2026-10-06"
     },
     "USDSGD=X": {
-      "price": 1.2987,
-      "change": -0.0018,
-      "changePct": -0.1399,
+      "price": 1.2985,
+      "change": -0.002,
+      "changePct": -0.1553,
       "high52": 1.3048,
       "low52": 1.2588,
       "volume": 0,
