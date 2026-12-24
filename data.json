@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 19:49:03",
+  "updated": "2026-12-24 20:09:42",
   "data": {
     "^VIX": {
       "price": 14.82,
@@ -31,7 +31,7 @@
       "changePct": 0.4969,
       "high52": 31361.37,
       "low52": 22841.42,
-      "volume": 711765635,
+      "volume": 717844945,
       "currency": "USD",
       "name": "NASDAQ-100",
       "ath": 31224.47,
@@ -86,9 +86,9 @@
       "athDate": "2026-10-06"
     },
     "USDSGD=X": {
-      "price": 1.2983,
-      "change": -0.0022,
-      "changePct": -0.1707,
+      "price": 1.2985,
+      "change": -0.002,
+      "changePct": -0.1553,
       "high52": 1.3048,
       "low52": 1.2588,
       "volume": 0,
