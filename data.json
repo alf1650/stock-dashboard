@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 18:48:56",
+  "updated": "2026-12-24 19:08:17",
   "data": {
     "^VIX": {
       "price": 14.82,
@@ -19,7 +19,7 @@
       "changePct": 0.8635,
       "high52": 54744.33,
       "low52": 45057.28,
-      "volume": 232361676,
+      "volume": 233653745,
       "currency": "USD",
       "name": "Dow Jones Industrial Average",
       "ath": 54349.12,
@@ -31,7 +31,7 @@
       "changePct": 0.4969,
       "high52": 31361.37,
       "low52": 22841.42,
-      "volume": 703080996,
+      "volume": 710223000,
       "currency": "USD",
       "name": "NASDAQ-100",
       "ath": 31224.47,
