@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25 06:15:13",
+  "updated": "2026-12-25 13:09:11",
   "data": {
     "^VIX": {
       "price": 14.82,
-      "change": -0.86,
-      "changePct": -5.4847,
+      "change": 0.0,
+      "changePct": 0.0,
       "high52": 40.03,
-      "low52": 0.0,
+      "low52": 13.52,
       "volume": 0,
       "currency": "USD",
       "name": "CBOE Volatility Index",
