@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25 20:48:56",
+  "updated": "2026-12-28 06:21:33",
   "data": {
     "^VIX": {
       "price": 14.82,
       "change": 0.0,
       "changePct": 0.0,
       "high52": 40.03,
-      "low52": 13.52,
+      "low52": 0.0,
       "volume": 0,
       "currency": "USD",
       "name": "CBOE Volatility Index",
@@ -31,7 +31,7 @@
       "changePct": 0.4969,
       "high52": 31361.37,
       "low52": 22841.42,
-      "volume": 720887888,
+      "volume": 720887888000,
       "currency": "USD",
       "name": "NASDAQ-100",
       "ath": 31224.47,
@@ -50,8 +50,8 @@
       "athDate": "2026-10-06"
     },
     "^RUT": {
-      "price": 2701.3967,
-      "change": 12.6167,
+      "price": 2701.397,
+      "change": 12.617,
       "changePct": 0.4692,
       "high52": 3069.71,
       "low52": 2404.99,
@@ -86,9 +86,9 @@
       "athDate": "2026-10-06"
     },
     "USDSGD=X": {
-      "price": 1.2985,
-      "change": -0.0026,
-      "changePct": -0.2006,
+      "price": 1.3007,
+      "change": null,
+      "changePct": null,
       "high52": 1.3048,
       "low52": 1.2588,
       "volume": 0,
@@ -135,7 +135,7 @@
       "week4Pct": 3.52,
       "sma200": 378.92,
       "vsSma200Pct": 3.85,
-      "high52": 489.09,
+      "high52": 469.4,
       "low52": 297.38
     },
     "PLTR": {
