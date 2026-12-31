@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31 13:35:24",
+  "updated": "2026-12-31 13:48:59",
   "data": {
     "^VIX": {
-      "price": 17.95,
-      "change": 1.13,
-      "changePct": 6.7182,
+      "price": 17.91,
+      "change": 1.09,
+      "changePct": 6.4804,
       "high52": 40.03,
       "low52": 13.8,
       "volume": 0,
@@ -67,7 +67,7 @@
       "changePct": -0.4825,
       "high52": 200.0,
       "low52": 140.22,
-      "volume": 110004,
+      "volume": 108161,
       "currency": "USD",
       "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
       "ath": 195.82,
