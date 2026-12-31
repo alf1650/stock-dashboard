@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31 06:15:26",
+  "updated": "2026-12-31 13:09:18",
   "data": {
     "^VIX": {
-      "price": 16.82,
-      "change": 1.27,
-      "changePct": 8.1672,
+      "price": 18.06,
+      "change": 1.24,
+      "changePct": 7.3722,
       "high52": 40.03,
-      "low52": 0.0,
+      "low52": 13.8,
       "volume": 0,
       "currency": "USD",
       "name": "CBOE Volatility Index",
@@ -62,33 +62,33 @@
       "athDate": "2026-08-14"
     },
     "VWRA.L": {
-      "price": 182.4,
-      "change": -0.8,
-      "changePct": -0.4367,
+      "price": 181.52,
+      "change": -0.88,
+      "changePct": -0.4825,
       "high52": 200.0,
       "low52": 140.22,
-      "volume": 171310,
+      "volume": 110004,
       "currency": "USD",
       "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
       "ath": 195.82,
       "athDate": "2026-08-17"
     },
     "XNAS.L": {
-      "price": 64.23,
-      "change": -0.44,
-      "changePct": -0.6804,
+      "price": 63.69,
+      "change": -0.54,
+      "changePct": -0.8407,
       "high52": 72.8,
       "low52": 53.46,
-      "volume": 88868,
+      "volume": 16757,
       "currency": "USD",
       "name": "Xtrackers NASDAQ 100 UCITS ETF 1C",
       "ath": 72.73,
       "athDate": "2026-10-06"
     },
     "USDSGD=X": {
-      "price": 1.3014,
-      "change": 0.0005,
-      "changePct": 0.0377,
+      "price": 1.3029,
+      "change": 0.002,
+      "changePct": 0.153,
       "high52": 1.3048,
       "low52": 1.2588,
       "volume": 0,
@@ -148,7 +148,7 @@
       "week4Pct": 17.93,
       "sma200": 159.77,
       "vsSma200Pct": 33.27,
-      "high52": 216.18,
+      "high52": 216.19,
       "low52": 106.37
     },
     "META": {
@@ -253,7 +253,7 @@
       "sma200": 814.46,
       "vsSma200Pct": -14.27,
       "high52": 1255.0,
-      "low52": 284.18
+      "low52": 294.86
     },
     "ARM": {
       "name": "Arm Holdings plc",
@@ -370,7 +370,7 @@
       "sma200": 88.98,
       "vsSma200Pct": -36.42,
       "high52": 142.35,
-      "low52": 36.87
+      "low52": 37.76
     },
     "LAC": {
       "name": "Lithium Americas Corp.",
